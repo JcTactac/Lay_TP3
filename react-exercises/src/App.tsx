@@ -3,6 +3,7 @@ import Counter from "./components/Compteur.tsx";
 import TodoList from "./components/TodoList.tsx";
 import FormContact from "./components/FormContact.tsx";
 import ProductFilter from "./components/FiltrageRecherche.tsx";
+import MultiStepForm from "./components/FormMultiEtapes.tsx";
 
 function App() {
     return (
@@ -30,6 +31,13 @@ function App() {
                     Exercice 3 : Formulaire de contact validé
                 </h3>
                 <FormContact/>
+            </section>
+
+            <section style={{marginBottom: '40px'}}>
+                <h3 style={{borderLeft: '4px solid #6f42c1', paddingLeft: '10px'}}>
+                    Exercice 4 : Formulaire multi-étapes
+                </h3>
+                <MultiStepForm/>
             </section>
 
             <section style={{marginBottom: '40px'}}>

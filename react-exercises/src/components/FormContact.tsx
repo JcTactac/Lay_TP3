@@ -47,7 +47,7 @@ function ContactForm() {
                 if (!value) {
                     return "L'email est requis";
                 }
-                else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+                else if (value != "/^[^\s@]+@[^\s@]+\.[^\s@]+$/") {
                     return "L'email est invalide";
                 }
                 else {
@@ -58,7 +58,7 @@ function ContactForm() {
                 if (!value) {
                     return 'Le téléphone est requis';
                 }
-                else if (!/^[0-9]{10}$/.test(value)) {
+                else if (value != "/^[0-9]{10}$/") {
                     return 'Le téléphone doit contenir exactement 10 chiffres';
                 }
                 else {
